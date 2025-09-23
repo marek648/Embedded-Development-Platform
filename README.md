@@ -1,7 +1,7 @@
 # Robotics Development Platform  
 *A Bachelor’s Thesis project — custom robot platform with PCB design, embedded firmware, and Android control app*  
 
-![Robot](https://github.com/marek648/Robotics-Development-Platform/blob/main/Images/Robot.jpg)  
+<img src="https://github.com/marek648/Robotics-Development-Platform/blob/main/Images/Robot.jpg" width="20%"> <img src="https://github.com/marek648/Robotics-Development-Platform/blob/main/Images/RobotInside.jpg" width="50%">
 
 ---
 
