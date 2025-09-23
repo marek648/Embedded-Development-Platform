@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/clayout">
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleX="5000"
+        android:src="@drawable/navbarbg"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/createbutton"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginRight="200dp"
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:src="@drawable/plusicon"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/editbutton"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="200dp"
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:src="@drawable/editicon"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/leftarrow"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:src="@drawable/leftarrow"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/rightarrow"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:rotation="180"
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:src="@drawable/leftarrow"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10px"
+        android:text="Default"
+        android:textAlignment="center"
+        android:textColor="#EEE"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <RelativeLayout
+        android:id="@+id/rlayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="132px"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@+id/createmenu"
+        android:layout_width="500px"
+        android:layout_height="405px"
+        android:layout_marginRight="25px"
+        android:layout_marginBottom="25px"
+        android:background="@drawable/editmenubg"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <TextView
+            android:id="@+id/titleadd"
+            android:layout_width="500px"
+            android:layout_height="50px"
+            android:layout_marginTop="25px"
+            android:textStyle="bold"
+            android:text="ADD"
+            android:textColor="#FFF"
+            android:textAlignment="center"/>
+
+        <ImageView
+            android:id="@+id/createmenuremove"
+            android:background="@drawable/remove"
+            android:layout_width="50px"
+            android:layout_height="50px"
+            android:layout_marginTop="25px"
+            android:layout_marginRight="25px"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentTop="true"/>
+
+        <TextView
+            android:id="@+id/createtext"
+            android:layout_width="500px"
+            android:layout_height="50px"
+            android:layout_marginTop="100px"
+            android:text="Text"
+            android:textColor="#FFF"
+            android:textAlignment="center"/>
+
+        <TextView
+            android:id="@+id/createbtn"
+            android:layout_width="500px"
+            android:layout_height="50px"
+            android:layout_marginTop="170px"
+            android:text="Button"
+            android:textColor="#FFF"
+            android:textAlignment="center"/>
+        <TextView
+            android:id="@+id/createsldr"
+            android:layout_width="500px"
+            android:layout_height="50px"
+            android:layout_marginTop="240px"
+            android:text="Slider"
+            android:textColor="#FFF"
+            android:textAlignment="center"/>
+        <!--<TextView
+            android:id="@+id/createconsole"
+            android:layout_width="500px"
+            android:layout_height="50px"
+            android:layout_marginTop="310px"
+            android:text="Console"
+            android:textColor="#FFF"
+            android:visibility="invisible"
+            android:textAlignment="center"/>-->
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@+id/editmenu"
+        android:layout_width="500px"
+        android:layout_height="700px"
+        android:background="@drawable/editmenubg"
+        android:visibility="invisible"
+        android:layout_marginRight="25px"
+        android:layout_marginTop="155px"
+        android:layout_marginBottom="25px"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <TextView
+            android:id="@+id/titleedit"
+            android:layout_width="500px"
+            android:layout_height="50px"
+            android:layout_marginTop="25px"
+            android:textStyle="bold"
+            android:text="EDIT"
+            android:textColor="#FFF"
+            android:textAlignment="center"/>
+        <ImageView
+            android:id="@+id/editmenuremove"
+            android:background="@drawable/remove"
+            android:layout_width="50px"
+            android:layout_height="50px"
+            android:layout_marginTop="25px"
+            android:layout_marginRight="25px"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentTop="true"/>
+        <TextView
+            android:id="@+id/removeV"
+            android:layout_width="500px"
+            android:layout_height="50px"
+            android:layout_marginBottom="50px"
+            android:text="Remove"
+            android:textColor="#FFF"
+            android:textAlignment="center"
+            android:layout_alignParentBottom="true"/>
+    </RelativeLayout>
+</android.support.constraint.ConstraintLayout>
